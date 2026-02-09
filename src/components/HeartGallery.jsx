@@ -89,6 +89,7 @@ const HeartGallery = () => {
                             whileHover={{ scale: 1.4, zIndex: 100, rotate: 0 }}
                             onMouseEnter={() => handleMouseEnter(item)}
                             onMouseLeave={handleMouseLeave}
+                            onClick={() => setSelectedImg(item.img)}
                             transition={{
                                 delay: index * 0.005,
                                 scale: { type: "spring", stiffness: 260, damping: 20 }

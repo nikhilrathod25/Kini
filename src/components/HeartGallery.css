@@ -503,20 +503,24 @@
     }
 
     .heart-grid {
-        grid-template-columns: repeat(11, 28px);
-        grid-template-rows: repeat(10, 28px);
-        gap: 3px;
+        grid-template-columns: repeat(11, 35px);
+        /* Increased from 28px */
+        grid-template-rows: repeat(10, 35px);
+        /* Increased from 28px */
+        gap: 4px;
     }
 
     .mini-polaroid-heart {
-        padding: 2px 2px 6px 2px;
-        border-radius: 2px;
+        padding: 3px 3px 10px 3px;
+        /* Slightly larger padding */
+        border-radius: 3px;
     }
 
     .lightbox-content {
         padding: 10px 10px 30px 10px;
         height: auto;
         max-height: 90vh;
+        width: 90vw;
     }
 
     .lightbox-content img {
@@ -524,10 +528,23 @@
     }
 }
 
-@media (max-width: 400px) {
+@media (max-width: 480px) {
     .heart-grid {
-        grid-template-columns: repeat(11, 24px);
-        grid-template-rows: repeat(10, 24px);
+        grid-template-columns: repeat(11, 30px);
+        /* Better fit for small phones */
+        grid-template-rows: repeat(10, 30px);
+        gap: 3px;
+    }
+
+    .mini-polaroid-heart {
+        padding: 2px 2px 8px 2px;
+    }
+}
+
+@media (max-width: 360px) {
+    .heart-grid {
+        grid-template-columns: repeat(11, 26px);
+        grid-template-rows: repeat(10, 26px);
         gap: 2px;
     }
 }
