@@ -62,13 +62,13 @@ const Proposal = () => {
                                 animate={{ opacity: 1 }}
                                 exit={{ opacity: 0 }}
                             >
-                                <div className="mail-seal">❤️</div>
+                                <div className="mail-seal">🩷</div>
                                 <h3>Final Question...</h3>
                                 <p className="proposal-question">Sweetheart, will you be my Valentine?</p>
 
                                 <div className="btn-container">
                                     <button className="btn-3d btn-yes" onClick={celebrate}>
-                                        Yes! ❤️
+                                        Yes! 🩷
                                     </button>
 
                                     <div className="no-anchor" style={{ width: '197px', height: '65px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
@@ -101,7 +101,7 @@ const Proposal = () => {
                                 animate={{ opacity: 1, y: 0 }}
                                 className="celebration-text"
                             >
-                                <h1>YES! ❤️</h1>
+                                <h1>YES! 🩷</h1>
                                 <p>You've made me the happiest ever!</p>
                                 <div className="celebration-emoji">💖🥳🌹</div>
                                 <button className="btn-3d btn-primary" style={{ marginTop: '30px' }} onClick={() => setIsCelebrated(false)}>
