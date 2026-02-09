@@ -135,10 +135,12 @@
     }
 
     .pulse-heart {
-        font-size: 3rem;
+        display: none;
+        /* Removed for cleaner mobile loader per user request */
     }
 
     .loader-content p {
         font-size: 1rem;
+        margin-top: 20px;
     }
 }
