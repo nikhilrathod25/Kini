@@ -44,7 +44,7 @@ const HeartGallery = () => {
     // Array of 70 items for a fuller heart grid
     const items = Array.from({ length: 70 }, (_, i) => ({
         id: i + 1,
-        img: `/assets/gallery/grid_photo_${(i % 10) + 1}_${[
+        img: `assets/gallery/grid_photo_${(i % 10) + 1}_${[
             '1770181382537', '1770181397254', '1770181301903', '1770181315748',
             '1770181330282', '1770181345108', '1770183048164', '1770183068942',
             '1770183084217', '1770183104156'
