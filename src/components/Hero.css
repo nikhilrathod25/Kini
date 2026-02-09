@@ -158,29 +158,9 @@
 }
 
 @media (max-width: 768px) {
-    .loader-video {
-        width: 100%;
-        height: 100%;
-        object-fit: contain;
-        /* Full video frame on loader as well */
-        object-position: center;
-        min-width: unset;
-        min-height: unset;
-        transform: translate(-50%, -50%);
-    }
-
-    .pulse-heart {
-        font-size: 3rem;
-    }
-
-    .loader-content p {
-        font-size: 1rem;
-    }
-
     .hero {
         padding: 40px 15px;
-        height: auto;
-        min-height: 100vh;
+        height: 100vh;
         display: flex;
         flex-direction: column;
         justify-content: center;
@@ -197,6 +177,7 @@
         display: flex;
         align-items: center;
         justify-content: center;
+        z-index: -2;
     }
 
     .hero-video {
@@ -207,26 +188,38 @@
         object-position: center;
     }
 
+    .hero-overlay {
+        background: rgba(0, 0, 0, 0.4);
+        /* Darken specifically on mobile for better text visibility over full frame */
+        z-index: -1;
+    }
+
     .hero-content {
-        margin-top: 20px;
+        margin-top: 0;
+        padding-top: 20vh;
+        /* Push text down slightly to typically clear faces in horizontal videos */
     }
 
     .hero-content h1 {
-        font-size: clamp(2.8rem, 12vw, 4.5rem);
+        font-size: clamp(2.5rem, 10vw, 4rem);
         letter-spacing: -1px;
-        margin-bottom: 20px;
-        text-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+        margin-bottom: 15px;
+        color: white;
+        background: none;
+        -webkit-text-fill-color: white;
+        text-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
     }
 
     .hero-content p {
-        margin-bottom: 35px;
-        font-size: 1.4rem;
-        text-shadow: 0 2px 10px rgba(255, 255, 255, 0.8), 0 0 5px rgba(0, 0, 0, 0.2);
+        margin-bottom: 30px;
+        font-size: 1.2rem;
+        color: white;
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
     }
 
     .btn-3d {
-        padding: 16px 45px;
-        font-size: 1.1rem;
+        padding: 14px 40px;
+        font-size: 1rem;
         letter-spacing: 2px;
     }
 
