@@ -14,7 +14,6 @@ const Loader = () => {
                 <source src="assets/transitions/video.mp4" type="video/mp4" />
                 Your browser does not support the video tag.
             </video>
-            <div className="pink-overlay"></div>
             <div className="loader-overlay">
                 <div className="loader-content">
                     <div className="pulse-heart">❤️</div>
