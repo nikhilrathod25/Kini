@@ -160,6 +160,22 @@
 @media (max-width: 768px) {
     .hero {
         padding: 0 15px;
+        height: 100vh;
+        /* Keep full height but adjust content */
+    }
+
+    .hero-video-container {
+        height: 100%;
+        /* Reduce height on mobile to prevent excessive cropping */
+        top: 0;
+    }
+
+    .hero-video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center center;
+        /* Ensure centers are visible */
     }
 
     .hero-content h1 {
@@ -170,6 +186,7 @@
 
     .hero-content p {
         margin-bottom: 30px;
+        font-size: clamp(1.4rem, 6vw, 1.8rem);
     }
 
     .btn-3d {
