@@ -30,10 +30,10 @@ const Soulmates = () => {
                         {snapshots.map((_, i) => (
                             <div key={i} className="together-pair">
                                 <div className="snap-card girl-snap">
-                                    <img src="/assets/misc/character_girl.png" alt="Her" />
+                                    <img src="assets/misc/character_girl.png" alt="Her" />
                                 </div>
                                 <div className="snap-card boy-snap">
-                                    <img src="/assets/misc/character_boy.png" alt="Him" />
+                                    <img src="assets/misc/character_boy.png" alt="Him" />
                                 </div>
                                 <div className="snap-heart">❤️</div>
                             </div>

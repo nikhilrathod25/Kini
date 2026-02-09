@@ -86,7 +86,7 @@ function App() {
                 id="story-start-section"
                 title="Our Beautiful Start"
                 text="Every story has a beginning, but ours felt like a scene from a dream where time stood still and the world faded away, leaving just us."
-                image="/assets/story/start.png"
+                image="assets/story/start.png"
                 isHeartBg={true}
               />
 
@@ -94,7 +94,7 @@ function App() {
                 id="story-today-section"
                 title="Building Our Forever"
                 text="Today, every moment with you is a treasure I hold dear. From the simple morning coffees to our grand adventures, I'm grateful for every second."
-                image="/assets/story/today.png"
+                image="assets/story/today.png"
                 reverse={true}
                 isHeartBg={true}
               />

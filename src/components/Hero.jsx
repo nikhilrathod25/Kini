@@ -25,7 +25,7 @@ const Hero = ({ onStartTransition }) => {
                     playsInline
                     className="hero-video"
                 >
-                    <source src="/assets/hero/video.mp4" type="video/mp4" />
+                    <source src="assets/hero/video.mp4" type="video/mp4" />
                 </video>
             </motion.div>
             <div className="hero-overlay" />

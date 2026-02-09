@@ -11,7 +11,7 @@ const Loader = () => {
                 className="loader-video"
                 onEnded={(e) => e.target.play()} // Loop if needed, though App.jsx handles timing
             >
-                <source src="/assets/transitions/video.mp4" type="video/mp4" />
+                <source src="assets/transitions/video.mp4" type="video/mp4" />
                 Your browser does not support the video tag.
             </video>
             <div className="pink-overlay"></div>

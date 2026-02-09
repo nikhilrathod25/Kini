@@ -25,7 +25,7 @@ const SoulmateTransition = ({ onComplete }) => {
                     className="transition-video"
                     onEnded={onComplete}
                 >
-                    <source src="/assets/Loader/start.mp4" type="video/mp4" />
+                    <source src="assets/Loader/start.mp4" type="video/mp4" />
                 </video>
             </div>
 
