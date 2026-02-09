@@ -164,8 +164,8 @@
         display: flex;
         flex-direction: column;
         justify-content: center;
-        background: #000 !important;
-        /* Force black background for video framing */
+        background: #fff0f3 !important;
+        /* Restore pink background for video framing */
     }
 
     .hero-video-container {
@@ -189,8 +189,8 @@
     }
 
     .hero-overlay {
-        background: rgba(0, 0, 0, 0.5);
-        /* Replace light pink with dark semi-transparent black for readability */
+        background: rgba(255, 182, 193, 0.2);
+        /* Soft pink overlay instead of dark */
         z-index: -1;
     }
 
@@ -204,17 +204,18 @@
         font-size: clamp(2.5rem, 10vw, 4rem);
         letter-spacing: -1px;
         margin-bottom: 15px;
-        color: white;
+        color: var(--deep-blush);
+        /* Restore pink heading color */
         background: none;
-        -webkit-text-fill-color: white;
-        text-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
+        -webkit-text-fill-color: var(--deep-blush);
+        text-shadow: 0 4px 15px rgba(255, 255, 255, 0.8);
     }
 
     .hero-content p {
         margin-bottom: 30px;
         font-size: 1.2rem;
-        color: #fff;
-        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+        color: var(--deep-blush);
+        text-shadow: 0 2px 10px rgba(255, 255, 255, 0.8);
         opacity: 0.9;
     }
 
