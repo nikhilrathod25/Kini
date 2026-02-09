@@ -1,0 +1,61 @@
+import React, { useRef } from 'react';
+import { motion, useScroll, useTransform } from 'framer-motion';
+import './Hero.css';
+
+const Hero = ({ onStartTransition }) => {
+    const ref = useRef(null);
+    const { scrollYProgress } = useScroll({
+        target: ref,
+        offset: ["start start", "end start"]
+    });
+
+    const backgroundY = useTransform(scrollYProgress, [0, 1], ["0%", "50%"]);
+    const textY = useTransform(scrollYProgress, [0, 1], ["0%", "100%"]);
+
+    return (
+        <section className="hero" ref={ref}>
+            <motion.div
+                className="hero-video-container"
+                style={{ y: backgroundY }}
+            >
+                <video
+                    autoPlay
+                    loop
+                    muted
+                    playsInline
+                    className="hero-video"
+                >
+                    <source src="/assets/hero/video.mp4" type="video/mp4" />
+                </video>
+            </motion.div>
+            <div className="hero-overlay" />
+
+            <motion.div
+                className="hero-content"
+                style={{ y: textY }}
+                initial={{ opacity: 0, y: 50 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 1, ease: "easeOut" }}
+            >
+                <h1>Our Love<br />Story</h1>
+                <p>Every moment with you is a cherished memory in the gallery of my heart.</p>
+                <div className="hero-actions">
+                    <button className="btn-3d btn-primary" onClick={onStartTransition}>
+                        Start Our Journey ✨
+                    </button>
+                </div>
+            </motion.div>
+
+            <div className="hero-scroll-indicator">
+                <motion.div
+                    animate={{ y: [0, 15, 0] }}
+                    transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
+                >
+                    ↓
+                </motion.div>
+            </div>
+        </section>
+    );
+};
+
+export default Hero;

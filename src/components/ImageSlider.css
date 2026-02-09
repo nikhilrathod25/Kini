@@ -1,0 +1,99 @@
+.slider-section {
+    padding: 100px 0;
+    overflow: hidden;
+    background: transparent;
+}
+
+.zipline-container {
+    width: 100%;
+    padding: 40px 0;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Gradient fades on the sides for a professional look */
+.zipline-container::before,
+.zipline-container::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    width: 200px;
+    height: 100%;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.zipline-container::before {
+    left: 0;
+    background: linear-gradient(to right, rgba(255, 255, 255, 1), transparent);
+}
+
+.zipline-container::after {
+    right: 0;
+    background: linear-gradient(to left, rgba(255, 255, 255, 1), transparent);
+}
+
+.zipline-track {
+    display: flex;
+    gap: 30px;
+    width: max-content;
+}
+
+.zipline-item {
+    position: relative;
+    width: 400px;
+    height: 250px;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 20px 45px rgba(255, 77, 109, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    flex-shrink: 0;
+    transition: transform 0.5s var(--transition-smooth);
+}
+
+/* Zig-Zag Alternating Styles */
+.zipline-item:nth-child(odd) {
+    transform: translateY(-20px) rotate(-3deg);
+}
+
+.zipline-item:nth-child(even) {
+    transform: translateY(20px) rotate(3deg);
+}
+
+.zipline-item:hover {
+    transform: scale(1.1) translateY(0) rotate(0) !important;
+    z-index: 5;
+    box-shadow: 0 30px 60px rgba(255, 77, 109, 0.25);
+}
+
+.zipline-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.zipline-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(255, 77, 109, 0.2), transparent);
+    opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+    .zipline-item {
+        width: 280px;
+        height: 180px;
+    }
+
+    /* Ensure rotations are maintained and noticeable on mobile */
+    .zipline-item:nth-child(odd) {
+        transform: translateY(-10px) rotate(-2deg);
+    }
+
+    .zipline-item:even {
+        transform: translateY(10px) rotate(2deg);
+    }
+}

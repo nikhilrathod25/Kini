@@ -1,0 +1,186 @@
+.soulmates-section {
+    position: relative;
+    padding: 120px 0;
+    min-height: 700px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    overflow: hidden;
+}
+
+.infinite-together-container {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.soulmates-title-overlay {
+    position: absolute;
+    top: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    z-index: 20;
+    pointer-events: none;
+    width: 100%;
+}
+
+.soulmates-title-overlay h3 {
+    font-family: var(--font-display);
+    font-size: 4rem;
+    font-weight: 800;
+    background: var(--gradient-primary, linear-gradient(135deg, #c9184a 0%, #ff4d6d 100%));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+    letter-spacing: -2px;
+}
+
+.soulmates-title-overlay p {
+    font-size: 1.6rem;
+    color: var(--text-dark);
+    font-weight: 600;
+    opacity: 0.9;
+}
+
+.together-track {
+    display: flex;
+    gap: 100px;
+    width: max-content;
+    padding: 0 50px;
+    align-items: center;
+}
+
+.together-pair {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 450px;
+    height: 350px;
+}
+
+.snap-card {
+    position: absolute;
+    width: 260px;
+    height: 320px;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 30px;
+    padding: 20px;
+    box-shadow: 0 30px 60px rgba(255, 77, 109, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.5s var(--transition-smooth);
+}
+
+.snap-card img {
+    height: 90%;
+    object-fit: contain;
+    filter: drop-shadow(0 15px 30px rgba(0, 0, 0, 0.1));
+}
+
+.girl-snap {
+    transform: translateX(-80px) rotate(-8deg);
+    z-index: 10;
+}
+
+.boy-snap {
+    transform: translateX(80px) rotate(8deg);
+    z-index: 5;
+}
+
+.together-pair:hover .girl-snap {
+    transform: translateX(-60px) rotate(-3deg) scale(1.05);
+}
+
+.together-pair:hover .boy-snap {
+    transform: translateX(60px) rotate(3deg) scale(1.05);
+}
+
+.snap-heart {
+    position: absolute;
+    font-size: 3.5rem;
+    z-index: 15;
+    filter: drop-shadow(0 0 15px rgba(255, 77, 109, 0.5));
+    animation: pulseHeart 2s infinite ease-in-out;
+}
+
+@keyframes pulseHeart {
+
+    0%,
+    100% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 15px rgba(255, 77, 109, 0.5));
+    }
+
+    50% {
+        transform: scale(1.3);
+        filter: drop-shadow(0 0 30px rgba(255, 77, 109, 0.8));
+    }
+}
+
+.track-fade {
+    position: absolute;
+    top: 0;
+    width: 250px;
+    height: 100%;
+    z-index: 15;
+    pointer-events: none;
+}
+
+.track-fade.left {
+    left: 0;
+    background: linear-gradient(to right, rgba(255, 255, 255, 1), transparent);
+}
+
+.track-fade.right {
+    right: 0;
+    background: linear-gradient(to left, rgba(255, 255, 255, 1), transparent);
+}
+
+.soulmates-particles {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.particle {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    font-size: 2.5rem;
+}
+
+@media (max-width: 768px) {
+    .soulmates-title-overlay h3 {
+        font-size: 2.5rem;
+    }
+
+    .snap-card {
+        width: 180px;
+        height: 240px;
+    }
+
+    .together-pair {
+        width: 300px;
+    }
+
+    .girl-snap {
+        transform: translateX(-50px) rotate(-8deg);
+    }
+
+    .boy-snap {
+        transform: translateX(50px) rotate(8deg);
+    }
+}

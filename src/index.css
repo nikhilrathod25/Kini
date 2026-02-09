@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Dancing+Script:wght@400..700&display=swap');
+
+:root {
+  --primary-pink: #ff4d6d;
+  --secondary-pink: #ff758f;
+  --soft-pink: #ffb3c1;
+  --bg-soft: #fff0f3;
+  --deep-blush: #c9184a;
+  --text-dark: #2b0d16;
+  --text-light: #594d5b;
+  --card-shadow: 0 15px 35px rgba(255, 77, 109, 0.12);
+  --transition-smooth: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  --border-radius: 25px;
+  --font-display: 'Outfit', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  --font-script: 'Dancing Script', cursive;
+  --font-body: 'Inter', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  background: #ffffff;
+  color: var(--text-dark);
+  overflow-x: hidden;
+  line-height: clamp(1.5, 3vw, 1.8);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+section {
+  padding: clamp(60px, 12vw, 120px) 0;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.section-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(20px, 5vw, 45px) 20px;
+  animation: subtleFloat 6s ease-in-out infinite;
+}
+
+@keyframes subtleFloat {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: clamp(40px, 10vw, 80px);
+}
+
+.section-header h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  background: linear-gradient(135deg, var(--deep-blush) 0%, #ff758f 50%, #ff4d6d 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 10px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.section-header p {
+  font-family: var(--font-script);
+  color: var(--primary-pink);
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  font-weight: 400;
+}
+
+.script-accent {
+  font-family: var(--font-script);
+  color: var(--primary-pink);
+}
+
+/* Scrollbar styling for premium feel */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-soft);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-pink);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--deep-blush);
+}
