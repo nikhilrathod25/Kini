@@ -179,11 +179,16 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 10px;
-    font-family: var(--font-serif);
-    font-weight: 600;
-    color: var(--text-light);
-    font-size: 1.1rem;
+    gap: clamp(10px, 3vw, 20px);
+    width: 100%;
+}
+
+.letter-heading-side {
+    font-family: var(--font-script);
+    font-size: clamp(2rem, 6vw, 3.2rem);
+    color: var(--deep-blush);
+    margin: 0;
+    white-space: nowrap;
 }
 
 .letter-heart {

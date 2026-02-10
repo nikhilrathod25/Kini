@@ -1,10 +1,22 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Gift, Heart } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import './Footer.css';
 
 const Footer = () => {
     const [isModalOpen, setIsModalOpen] = useState(false);
+
+    // Lock body scroll when modal is open
+    useEffect(() => {
+        if (isModalOpen) {
+            document.body.style.overflow = 'hidden';
+        } else {
+            document.body.style.overflow = 'unset';
+        }
+        return () => {
+            document.body.style.overflow = 'unset';
+        };
+    }, [isModalOpen]);
 
     return (
         <footer className="footer">
@@ -53,11 +65,11 @@ const Footer = () => {
                             <button className="modal-close" onClick={() => setIsModalOpen(false)}>&times;</button>
 
                             <div className="letter-header">
-                                <h2 className="letter-heading">Kin</h2>
+
                                 <div className="letter-names">
-                                    <span>Nik</span>
-                                    <Heart className="letter-heart" size={20} fill="var(--primary-pink)" stroke="var(--primary-pink)" />
-                                    <span>Kin</span>
+                                    <h2 className="letter-heading-side">Kin</h2>
+                                    <Heart className="letter-heart" size={24} fill="#ff4d6d" stroke="#ff4d6d" />
+                                    <h2 className="letter-heading-side">Nik</h2>
                                 </div>
                             </div>
 
@@ -75,11 +87,7 @@ const Footer = () => {
                                 <p className="letter-signature">Forever yours, <br />Nik ❤️</p>
                             </div>
 
-                            <div className="letter-decoration">
-                                <span>❤️</span>
-                                <span>✨</span>
-                                <span>🌸</span>
-                            </div>
+
                         </motion.div>
                     </div>
                 )}
