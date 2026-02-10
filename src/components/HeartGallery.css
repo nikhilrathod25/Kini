@@ -523,6 +523,17 @@
         height: 100%;
         opacity: 0.2;
     }
+
+    .lightbox-content {
+        padding: 10px 10px 30px 10px;
+        height: auto;
+        max-height: 90vh;
+        width: 90vw;
+    }
+
+    .lightbox-content img {
+        max-height: 70vh;
+    }
 }
 
 @media (max-width: 480px) {
