@@ -4,6 +4,14 @@ import './Hero.css';
 
 const Hero = ({ onStartTransition }) => {
     const ref = useRef(null);
+    const [isMobile, setIsMobile] = React.useState(typeof window !== 'undefined' ? window.innerWidth <= 768 : false);
+
+    React.useEffect(() => {
+        const handleResize = () => setIsMobile(window.innerWidth <= 768);
+        window.addEventListener('resize', handleResize);
+        return () => window.removeEventListener('resize', handleResize);
+    }, []);
+
     const { scrollYProgress } = useScroll({
         target: ref,
         offset: ["start start", "end start"]
@@ -19,22 +27,17 @@ const Hero = ({ onStartTransition }) => {
                 style={{ y: backgroundY }}
             >
                 <video
+                    key={isMobile ? 'mobile-v' : 'desktop-v'}
                     autoPlay
                     loop
                     muted
                     playsInline
-                    className="hero-video desktop-video"
+                    className="hero-video"
                 >
-                    <source src="/assets/hero/hero-video-new.mp4" type="video/mp4" />
-                </video>
-                <video
-                    autoPlay
-                    loop
-                    muted
-                    playsInline
-                    className="hero-video mobile-video"
-                >
-                    <source src="/assets/hero/herobg-mobile.mp4" type="video/mp4" />
+                    <source
+                        src={isMobile ? "assets/hero/herobg-mobile.mp4" : "assets/hero/hero-video-new.mp4"}
+                        type="video/mp4"
+                    />
                 </video>
             </motion.div>
             <div className="hero-overlay" />
