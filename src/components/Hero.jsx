@@ -49,7 +49,7 @@ const Hero = ({ onStartTransition }) => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 1, ease: "easeOut" }}
             >
-                <h1>Our Love<br />Story</h1>
+                <h1>Happy Valentine's <br />Day</h1>
                 <div className="hero-bottom-content">
                     <p>Every moment with you is a cherished memory in the gallery of my heart.</p>
                     <div className="hero-actions">
