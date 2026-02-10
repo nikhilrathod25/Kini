@@ -75,7 +75,7 @@ function App() {
             transition={{ duration: 1 }}
           >
             <FloatingHearts />
-            <div id="cursor-heart" className="cursor-heart">❤️</div>
+            <div id="cursor-heart" className="cursor-heart">🩷</div>
 
             <Hero onStartTransition={handleStartTransition} />
 
@@ -128,7 +128,7 @@ function App() {
                     initial={{ scale: 0.5, y: 100 }}
                     animate={{ scale: 1, y: 0 }}
                   >
-                    <h1>Perfectly Correct! ❤️</h1>
+                    <h1>Perfectly Correct! 🩷</h1>
                     <p>You know my heart better than anyone.</p>
                     <div className="success-emoji">💖✨🦋</div>
                     <button className="btn-3d" onClick={() => setSuccess(false)}>Continue Journey 🌹</button>
