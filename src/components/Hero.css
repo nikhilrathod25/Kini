@@ -172,8 +172,9 @@
         display: flex;
         flex-direction: column;
         justify-content: center;
-        background: #fff0f3 !important;
-        /* Restore pink background for video framing */
+        background: transparent !important;
+        z-index: 1;
+        /* Create stacking context */
     }
 
     .hero-video-container {
@@ -181,7 +182,8 @@
         top: 0;
         left: 0;
         width: 100%;
-        height: 100%;
+        height: 120%;
+        /* Same as desktop for parallax support */
         display: flex;
         align-items: center;
         justify-content: center;
@@ -205,8 +207,8 @@
     }
 
     .hero-overlay {
-        background: rgba(255, 182, 193, 0.2);
-        /* Soft pink overlay instead of dark */
+        background: radial-gradient(circle at center, rgba(255, 255, 255, 0.2) 0%, rgba(255, 240, 243, 0.6) 50%, rgba(255, 182, 193, 0.4) 100%);
+        /* Slightly more opaque fallback overlay */
         z-index: -1;
     }
 
