@@ -4,8 +4,8 @@
     left: 0;
     width: 100%;
     height: 100%;
-    z-index: 0;
-    /* Changed from -10 to show behind content but above base */
+    z-index: 5;
+    /* Floating above background layers */
     overflow: hidden;
     pointer-events: none;
 }
@@ -41,8 +41,8 @@
     position: absolute;
     color: var(--primary-pink);
     filter: blur(1px);
-    opacity: 0.6;
-    /* Increased for better visibility */
+    opacity: 0.8;
+    /* High visibility */
 }
 
 /* Ensure global app background is transparent to show the fixed mesh */

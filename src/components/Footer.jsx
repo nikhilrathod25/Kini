@@ -56,7 +56,7 @@ const Footer = () => {
                                 <h2 className="letter-heading">Kin</h2>
                                 <div className="letter-names">
                                     <span>Nik</span>
-                                    <Heart className="letter-heart" size={20} fill="var(--primary-pink)" />
+                                    <Heart className="letter-heart" size={20} fill="var(--primary-pink)" stroke="var(--primary-pink)" />
                                     <span>Kin</span>
                                 </div>
                             </div>
