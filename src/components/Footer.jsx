@@ -20,7 +20,10 @@ const Footer = () => {
                         <h2 className="footer-logo">Forever<span>US</span></h2>
                         <p className="footer-tagline-simple">Your love story, beautifully told.</p>
                         <div className="footer-gift-container">
-                            <Gift className="gift-icon" size={32} />
+                            <button className="footer-gift-button">
+                                <Gift className="gift-icon" size={24} />
+                                <span>Click me!</span>
+                            </button>
                         </div>
                     </div>
 
