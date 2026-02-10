@@ -50,11 +50,13 @@ const Hero = ({ onStartTransition }) => {
                 transition={{ duration: 1, ease: "easeOut" }}
             >
                 <h1>Our Love<br />Story</h1>
-                <p>Every moment with you is a cherished memory in the gallery of my heart.</p>
-                <div className="hero-actions">
-                    <button className="btn-3d btn-primary" onClick={onStartTransition}>
-                        Start Our Journey ✨
-                    </button>
+                <div className="hero-bottom-content">
+                    <p>Every moment with you is a cherished memory in the gallery of my heart.</p>
+                    <div className="hero-actions">
+                        <button className="btn-3d btn-primary" onClick={onStartTransition}>
+                            Start Our Journey ✨
+                        </button>
+                    </div>
                 </div>
             </motion.div>
 
