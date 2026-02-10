@@ -1,8 +1,11 @@
-import React from 'react';
-import { Gift } from 'lucide-react';
+import React, { useState } from 'react';
+import { Gift, Heart } from 'lucide-react';
+import { motion, AnimatePresence } from 'framer-motion';
 import './Footer.css';
 
 const Footer = () => {
+    const [isModalOpen, setIsModalOpen] = useState(false);
+
     return (
         <footer className="footer">
             <div className="footer-wave">
@@ -20,7 +23,10 @@ const Footer = () => {
                         <h2 className="footer-logo">Forever<span>US</span></h2>
                         <p className="footer-tagline-simple">Your love story, beautifully told.</p>
                         <div className="footer-gift-container">
-                            <button className="footer-gift-button">
+                            <button
+                                className="footer-gift-button"
+                                onClick={() => setIsModalOpen(true)}
+                            >
                                 <Gift className="gift-icon" size={24} />
                                 <span>Click me!</span>
                             </button>
@@ -30,9 +36,54 @@ const Footer = () => {
                 </div>
 
                 <div className="footer-bottom-simple">
-                    <p>&copy; {new Date().getFullYear()} Forever US. Made with Love ❤️</p>
+                    <p>&copy; {new Date().getFullYear()} Forever US. Made with Love 🩷</p>
                 </div>
             </div>
+
+            <AnimatePresence>
+                {isModalOpen && (
+                    <div className="gift-modal-overlay" onClick={() => setIsModalOpen(false)}>
+                        <motion.div
+                            className="gift-modal-content"
+                            initial={{ scale: 0.5, opacity: 0, rotate: -5 }}
+                            animate={{ scale: 1, opacity: 1, rotate: 0 }}
+                            exit={{ scale: 0.5, opacity: 0, rotate: 5 }}
+                            onClick={(e) => e.stopPropagation()}
+                        >
+                            <button className="modal-close" onClick={() => setIsModalOpen(false)}>&times;</button>
+
+                            <div className="letter-header">
+                                <h2 className="letter-heading">Kin</h2>
+                                <div className="letter-names">
+                                    <span>Nik</span>
+                                    <Heart className="letter-heart" size={20} fill="var(--primary-pink)" />
+                                    <span>Kin</span>
+                                </div>
+                            </div>
+
+                            <div className="letter-body">
+                                <p>To my dearest Kin,</p>
+                                <p>
+                                    Every moment we share is a gift I never expected. You are the light that turns my every day into something extraordinary.
+                                </p>
+                                <p>
+                                    From our first hello to this very second, my heart has known only one thing: that you are my forever. Thank you for being you, for loving me, and for making life a beautiful adventure.
+                                </p>
+                                <p>
+                                    I promise to always hold your hand, to laugh with you, and to cherish every single memory we build together.
+                                </p>
+                                <p className="letter-signature">Forever yours, <br />Nik 🩷</p>
+                            </div>
+
+                            <div className="letter-decoration">
+                                <span>🩷</span>
+                                <span>✨</span>
+                                <span>🌸</span>
+                            </div>
+                        </motion.div>
+                    </div>
+                )}
+            </AnimatePresence>
         </footer>
     );
 };
