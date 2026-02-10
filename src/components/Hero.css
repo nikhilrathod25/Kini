@@ -164,8 +164,8 @@
         display: flex;
         flex-direction: column;
         justify-content: center;
-        background: #000 !important;
-        /* Black background to fill bars for object-fit: contain */
+        background: #fff0f3 !important;
+        /* Light pink background instead of black */
         z-index: 1;
         /* Create stacking context */
     }
@@ -192,21 +192,26 @@
     }
 
     .hero-overlay {
-        background: rgba(0, 0, 0, 0.1);
+        background: rgba(255, 255, 255, 0.1);
         /* Minimum overlay to ensure visibility */
         z-index: -1;
     }
 
     .hero-content {
         margin-top: 0;
-        padding-top: 15vh;
-        /* Balanced positioning for mobile view */
+        height: 80vh;
+        /* Controlled height for layout separation */
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 40px 0;
+        box-sizing: border-box;
     }
 
     .hero-content h1 {
         font-size: clamp(2.5rem, 10vw, 4rem);
         letter-spacing: -1px;
-        margin-bottom: 15px;
+        margin-bottom: 0;
         color: var(--deep-blush);
         /* Restore pink heading color */
         background: none;
@@ -215,8 +220,8 @@
     }
 
     .hero-content p {
-        margin-bottom: 30px;
-        font-size: 1.2rem;
+        margin-bottom: 20px;
+        font-size: 1.1rem;
         color: var(--deep-blush);
         text-shadow: 0 2px 10px rgba(255, 255, 255, 0.8);
         opacity: 0.9;
