@@ -39,10 +39,10 @@
 
 .bg-heart {
     position: absolute;
-    color: var(--primary-pink);
-    filter: blur(1px);
-    opacity: 0.8;
-    /* High visibility */
+    filter: blur(0.5px);
+    /* Reduced blur for sharpness */
+    opacity: 0.9;
+    /* Very High visibility */
 }
 
 /* Ensure global app background is transparent to show the fixed mesh */

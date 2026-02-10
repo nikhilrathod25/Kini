@@ -72,7 +72,7 @@ const Footer = () => {
                                 <p>
                                     I promise to always hold your hand, to laugh with you, and to cherish every single memory we build together.
                                 </p>
-                                <p className="letter-signature">Forever yours, <br />Nik 🩷</p>
+                                <p className="letter-signature">Forever yours, <br />Nik ❤️</p>
                             </div>
 
                             <div className="letter-decoration">

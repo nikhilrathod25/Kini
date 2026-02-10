@@ -35,7 +35,7 @@ const FloatingHearts = () => {
                         fontSize: heart.size
                     }}
                 >
-                    <span>{['🩷', '💖', '💗', '💓'][heart.id % 4]}</span>
+                    <span>❤️</span>
                 </motion.div>
             ))}
         </div>
