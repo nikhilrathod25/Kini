@@ -159,7 +159,8 @@
 
 @media (max-width: 768px) {
     .hero {
-        padding: 40px 15px;
+        padding: 0 15px;
+        /* Removed top/bottom padding to eliminate gaps */
         height: 100vh;
         display: flex;
         flex-direction: column;
@@ -188,7 +189,8 @@
         height: 100%;
         object-fit: contain;
         /* Show the entire video frame without any cutting */
-        object-position: center;
+        object-position: center top;
+        /* Shift video to top to remove top whitespace */
     }
 
     .hero-overlay {
@@ -204,7 +206,8 @@
         display: flex;
         flex-direction: column;
         justify-content: space-between;
-        padding: 60px 0 20px 0;
+        padding: 20px 0 10px 0;
+        /* Tightened padding for better vertical fit */
         box-sizing: border-box;
     }
 
@@ -213,11 +216,14 @@
         flex-direction: column;
         align-items: center;
         gap: 10px;
+        padding-bottom: 20px;
     }
 
     .hero-content h1 {
         font-size: clamp(2.5rem, 10vw, 4rem);
         letter-spacing: -1px;
+        margin-top: 0;
+        /* Ensure no top margin pushing it down */
         margin-bottom: 0;
         color: var(--deep-blush);
         /* Restore pink heading color */
@@ -227,7 +233,8 @@
     }
 
     .hero-content p {
-        margin-bottom: 20px;
+        margin-bottom: 10px;
+        /* Reduced margin */
         font-size: 1.2rem;
         color: var(--deep-blush);
         text-shadow: 0 2px 10px rgba(255, 255, 255, 0.8);
