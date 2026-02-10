@@ -35,7 +35,7 @@ const Hero = ({ onStartTransition }) => {
                     className="hero-video"
                 >
                     <source
-                        src={isMobile ? "assets/hero/herobg-mobile.mp4" : "assets/hero/hero-video-new.mp4"}
+                        src={`${import.meta.env.BASE_URL}assets/hero/${isMobile ? 'herobg-mobile.mp4' : 'hero-video-new.mp4'}`}
                         type="video/mp4"
                     />
                 </video>
