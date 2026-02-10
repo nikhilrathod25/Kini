@@ -23,9 +23,18 @@ const Hero = ({ onStartTransition }) => {
                     loop
                     muted
                     playsInline
-                    className="hero-video"
+                    className="hero-video desktop-video"
                 >
                     <source src="assets/hero/hero-video-new.mp4" type="video/mp4" />
+                </video>
+                <video
+                    autoPlay
+                    loop
+                    muted
+                    playsInline
+                    className="hero-video mobile-video"
+                >
+                    <source src="assets/hero/herobg-mobile.mp4" type="video/mp4" />
                 </video>
             </motion.div>
             <div className="hero-overlay" />
