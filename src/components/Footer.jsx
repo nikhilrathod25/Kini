@@ -36,7 +36,7 @@ const Footer = () => {
                 </div>
 
                 <div className="footer-bottom-simple">
-                    <p>&copy; {new Date().getFullYear()} Forever US. Made with Love 🩷</p>
+                    <p>&copy; {new Date().getFullYear()} Forever US. Made with Love ❤️</p>
                 </div>
             </div>
 
@@ -76,7 +76,7 @@ const Footer = () => {
                             </div>
 
                             <div className="letter-decoration">
-                                <span>🩷</span>
+                                <span>❤️</span>
                                 <span>✨</span>
                                 <span>🌸</span>
                             </div>
