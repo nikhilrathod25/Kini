@@ -52,7 +52,7 @@ const HeartGallery = () => {
     }));
 
     return (
-        <section id="heart-gallery" className="heart-gallery-section">
+        <section id="heart-gallery" className={`heart-gallery-section ${selectedImg ? 'has-lightbox' : ''}`}>
             <div className="section-header">
                 <motion.h2
                     initial={{ opacity: 0, scale: 0.9 }}

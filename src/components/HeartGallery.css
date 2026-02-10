@@ -5,6 +5,12 @@
     border-top: 1px solid rgba(255, 77, 109, 0.05);
     border-bottom: 1px solid rgba(255, 77, 109, 0.05);
     padding: 120px 0;
+    z-index: 10;
+}
+
+.heart-gallery-section.has-lightbox {
+    z-index: 999999;
+    /* Break above footer and everything */
 }
 
 .heart-gallery-section::before {
@@ -403,16 +409,16 @@
 /* Lightbox Styles */
 .lightbox-overlay {
     position: fixed;
-    top: 0;
-    left: 0;
+    inset: 0;
     width: 100%;
-    height: 100vh;
-    background: rgba(18, 5, 8, 0.98);
-    backdrop-filter: blur(15px);
+    height: 100dvh;
+    background: #000000;
+    /* Solid black background to hide everything behind */
+    backdrop-filter: blur(20px);
     display: flex;
     align-items: center;
     justify-content: center;
-    z-index: 200000;
+    z-index: 9999999;
     padding: 20px;
 }
 
