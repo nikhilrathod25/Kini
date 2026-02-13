@@ -3,12 +3,12 @@ import { motion } from 'framer-motion';
 import './ImageSlider.css';
 
 const images = [
-    { id: 1, src: 'assets/nk-img/WhatsApp Image 2026-02-13 at 12.58.50 PM (1).jpeg' },
-    { id: 2, src: 'assets/nk-img/WhatsApp Image 2026-02-13 at 12.58.27 PM (1).jpeg' },
-    { id: 3, src: 'assets/nk-img/WhatsApp Image 2026-02-13 at 12.58.28 PM.jpeg' },
-    { id: 4, src: 'assets/nk-img/WhatsApp Image 2026-02-13 at 12.58.33 PM (1).jpeg' },
-    { id: 5, src: 'assets/nk-img/WhatsApp Image 2026-02-13 at 12.58.36 PM (1).jpeg' },
-    { id: 6, src: 'assets/nk-img/WhatsApp Image 2026-02-13 at 12.58.44 PM.jpeg' },
+    { id: 1, src: `${import.meta.env.BASE_URL}assets/nk-img/nk-45.jpeg` },
+    { id: 2, src: `${import.meta.env.BASE_URL}assets/nk-img/nk-2.jpeg` },
+    { id: 3, src: `${import.meta.env.BASE_URL}assets/nk-img/nk-6.jpeg` },
+    { id: 4, src: `${import.meta.env.BASE_URL}assets/nk-img/nk-8.jpeg` },
+    { id: 5, src: `${import.meta.env.BASE_URL}assets/nk-img/nk-16.jpeg` },
+    { id: 6, src: `${import.meta.env.BASE_URL}assets/nk-img/nk-36.jpeg` },
 ];
 
 const ImageSlider = () => {
