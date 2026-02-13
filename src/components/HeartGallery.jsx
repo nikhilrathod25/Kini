@@ -41,14 +41,63 @@ const HeartGallery = () => {
         setHoveringId(null);
     };
 
-    // Array of 70 items for a fuller heart grid
+    // List of images from nk-img folder (49 images)
+    const galleryImages = [
+        "WhatsApp Image 2026-02-13 at 12.58.26 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.27 PM (1).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.27 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.28 PM (1).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.28 PM (2).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.28 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.29 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.33 PM (1).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.33 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.34 PM (1).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.34 PM (2).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.34 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.35 PM (1).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.35 PM (2).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.35 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.36 PM (1).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.36 PM (2).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.36 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.37 PM (1).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.37 PM (2).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.37 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.38 PM (1).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.38 PM (2).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.38 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.39 PM (1).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.39 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.40 PM (1).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.40 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.41 PM (1).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.41 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.42 PM (1).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.42 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.43 PM (1).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.43 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.44 PM (1).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.44 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.45 PM (1).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.45 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.46 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.47 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.48 PM (1).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.48 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.49 PM (1).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.49 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.50 PM (1).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.50 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.51 PM (1).jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.51 PM.jpeg",
+        "WhatsApp Image 2026-02-13 at 12.58.52 PM.jpeg"
+    ];
+
+    // Array of 70 items for a fuller heart grid, cycling through the 49 images
     const items = Array.from({ length: 70 }, (_, i) => ({
         id: i + 1,
-        img: `assets/gallery/grid_photo_${(i % 10) + 1}_${[
-            '1770181382537', '1770181397254', '1770181301903', '1770181315748',
-            '1770181330282', '1770181345108', '1770183048164', '1770183068942',
-            '1770183084217', '1770183104156'
-        ][i % 10]}.png`
+        img: `assets/nk-img/${galleryImages[i % galleryImages.length]}`
     }));
 
     return (

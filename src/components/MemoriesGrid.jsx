@@ -3,9 +3,9 @@ import { motion } from 'framer-motion';
 import './MemoriesGrid.css';
 
 const memories = [
-    { id: 1, img: 'assets/memories/1.png', title: 'Our First Date', delay: 0.1 },
-    { id: 2, img: 'assets/memories/2.png', title: 'Summer Vibes', delay: 0.2 },
-    { id: 3, img: 'assets/memories/3.png', title: 'Forever & Always', delay: 0.3 },
+    { id: 1, img: 'assets/nk-img/WhatsApp Image 2026-02-13 at 12.58.34 PM (1).jpeg', title: 'A Beautiful Moment', delay: 0.1 },
+    { id: 2, img: 'assets/nk-img/WhatsApp Image 2026-02-13 at 12.58.35 PM (1).jpeg', title: 'Serenity & Love', delay: 0.2 },
+    { id: 3, img: 'assets/nk-img/WhatsApp Image 2026-02-13 at 12.58.44 PM (1).jpeg', title: 'Forever Together', delay: 0.3 },
 ];
 
 const MemoriesGrid = () => {
